@@ -1,0 +1,11 @@
+{
+    "name": "Tijaroh",
+    "alias": "tijaroh",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Tijaroh\\Providers\\TijarohServiceProvider"
+    ],
+    "files": []
+}
